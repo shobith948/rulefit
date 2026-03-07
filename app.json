@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "RuleIt",
+    "slug": "ruleit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0A"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0A"
+      },
+      "package": "com.ruleit.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ]
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ruleit.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "RuleIt needs your location to track your activity and claim territory zones.",
+        "NSLocationAlwaysUsageDescription": "RuleIt uses background location to defend your zones while you're active.",
+        "NSMotionUsageDescription": "RuleIt uses motion data to detect your activity type (walk/run/jog)."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "RuleIt needs location to track your runs and claim territory."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#FF4D00"
+        }
+      ]
+    ],
+    "scheme": "ruleit",
+    "extra": {
+      "router": { "origin": false },
+      "eas": { "projectId": "YOUR_EAS_PROJECT_ID" }
+    }
+  }
+}
