@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053558526147",
+    "project_id": "rulefit",
+    "storage_bucket": "rulefit.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053558526147:android:6697882233d9e231681276",
+        "android_client_info": {
+          "package_name": "com.rulefit.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKg2EaVKv0ZjtjmK153d9EeZqSW1tVIks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
