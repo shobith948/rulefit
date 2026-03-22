@@ -1,4 +1,4 @@
-package com.rulefitrn
+package com.rulefit.app
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

@@ -1,4 +1,4 @@
-package com.rulefitrn
+package com.rulefit.app
 
 import android.app.Application
 import com.facebook.react.PackageList
